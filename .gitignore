@@ -3,6 +3,10 @@ Thumbs.db
 Desktop.ini
 __pycache__/
 *.pyc
+*.egg-info/
+.pytest_cache/
+dist/
+build/
 .venv/
 venv/
 .env
