@@ -17,6 +17,7 @@ Converted from `docs/` for humans and AI. PDF body text is page-wise; equations 
 | `类器官药敏_CTG联合AI图像分析.md` | docs/*.docx | Technical path: keep CTG as endpoint anchor; brightfield whole-well imaging for process and heterogeneity |
 | `类器官药敏_CTG联合AI图像分析_虚拟药敏结果示例.md` | docs/*.docx | **Target report template**: fields, iGR bins, QC, joint readout, appendix formulas |
 | `数据收集方案.md` | docs/*.docx | Pilot: 2 vacuolated PDOs, gemcitabine/paclitaxel, 0-72 h imaging + T0/T72 CTG |
+| `算法部门任务讨论稿.md` | written for meeting | Algorithm-team discussion: table-5 step 5 tasks vs pilot data, decisions on scope/timeline |
 
 Figures for the virtual report: `assets/` + stem of `类器官药敏_CTG联合AI图像分析_虚拟药敏结果示例.md`
 
